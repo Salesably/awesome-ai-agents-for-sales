@@ -273,6 +273,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
 | [Fireflies MCP](https://docs.fireflies.ai/mcp) | Search meetings and pull transcripts and summaries into any agent. | Included with Fireflies |
+| [Groundsocial MCP](https://groundsocial.dev/mcp) | Remote MCP server at api.groundsocial.dev/mcp: read public posts, comments and profiles on Reddit, X, LinkedIn, Hacker News and 70+ platforms to find buying-intent posts and research prospects before outreach. | Pay per call, 100 free credits |
 | [Honk](https://github.com/danii1/honk-crm) | Self-hosted CRM MCP server for leads, conversations, drafts, follow-ups, and pipeline records. | Free (self-hosted, AGPL-3.0) |
 | [HubSpot MCP Server](https://developers.hubspot.com/mcp) | Official remote server at mcp.hubspot.com. CRM objects, properties, and reports via OAuth. | Included with HubSpot |
 | [Leadsets](https://www.leadsets.ai) | Remote MCP server at mcp.leadsets.ai: B2B people and company search, enrichment, and work email verification for agents. Plus 50 open-source [GTM skills](https://github.com/leadsets/leadsets-skills). | Free 1,000 records; from $29/mo |
