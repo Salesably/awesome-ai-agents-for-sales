@@ -55,9 +55,9 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Rox](https://www.rox.com/) | Agent swarms for AEs: generate pipeline, qualify, manage deals, expand accounts. Built for the Global 2000. | Contact sales |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | AI agents for prospecting, coaching, and CRM automation within Salesforce ecosystem. | Salesforce add-on |
 | [Salesforge (Agent Frank)](https://www.salesforge.ai/) | Autonomous AI SDR that writes, sends, and replies across unlimited mailboxes with built-in warmup. | $48/mo+ |
-| [SoloRiff](https://soloriff.com/) | Give it your website: finds the buyers and the right people in them, verifies every address, writes to each one, answers replies, runs the product demo on a live call and books the meeting. | Pay as you go, from $0.16 per lead |
+| [SoloRiff](https://soloriff.com/) | Finds buyers from your website, verifies emails, writes outreach, answers replies, runs live product demos and books meetings. | Pay as you go, from $0.16/lead |
 | [Unify](https://www.unifygtm.com/) | Warm outbound platform: intent signals, AI research agents, and sequencing in one system. | Contact sales |
-| [Vendo AI](https://vendo-ai.com/vendo-sdr/) | AI SDR: 24 signal hunters spot hiring, funding and leadership changes, find the decision-maker and draft the first email or LinkedIn message. | Free start; from $99/mo |
+| [Vendo AI](https://vendo-ai.com/vendo-sdr/) | AI SDR that watches hiring, funding and leadership-change signals, finds the decision-maker and drafts the first email or LinkedIn message. | Free start; from $99/mo |
 | [VoiceOI](https://voiceoi.com/) | No-code outbound AI voice bots: qualify leads, live-transfer qualified callers to closers. VICIdial remote agents or any SIP carrier. | $30/bot/mo+ (prepaid) |
 | [Workforce Wave](https://www.workforcewave.com/) | AI voice agent for inbound calls. Answers 24/7, books appointments, and captures leads for small and mid-sized businesses. | Contact sales |
 
@@ -272,7 +272,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Alpha OSINT Prospector](https://github.com/johnisanerd/alphaosint-prospector) | Open-source Claude Code plugin (local MCP server + 6 skills). Finds companies hiring for the roles you sell into, scores them 0-100 and names decision-makers. | Free (MIT); Apify usage billed |
 | [Anthropic Sales Plugin](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | Open-source Claude plugin: account research, call prep, pipeline review, forecast, and CRM hygiene skills. | Free (open source) |
 | [Apollo MCP](https://docs.apollo.io/docs/apollo-mcp) | Official server at mcp.apollo.io. Search, enrich, and sequence from the 265M+ contact database. | Included with Apollo |
-| [Argorant MCP](https://github.com/argorant/argorant-mcp) | Hosted remote server at mcp.argorant.com. Search 600M+ B2B contacts, get work emails, write and launch campaigns, sort replies. Asks before anything is bought or sent. | Paid plans (argorant.com/pricing) |
+| [Argorant MCP](https://github.com/argorant/argorant-mcp) | Hosted remote server at mcp.argorant.com: search B2B contacts, find work emails, launch campaigns and sort replies. Asks before buying or sending. | Paid plans |
 | [Attio MCP](https://docs.attio.com/mcp/overview) | Official remote server. Records, lists, and notes in natural language via OAuth. | Included with Attio |
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
@@ -284,7 +284,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Linkedcamp MCP](https://docs.linkedcamp.com/mcp/overview) | Official remote server at mcp.linkedcamp.com. LinkedIn and email campaigns, unified inbox, leads and analytics in 133 tools. | Included with Linkedcamp, from $79/mo |
 | [looot MCP](https://looot.ai) | Remote MCP server at api.looot.ai/mcp: work email and phone lookup, email verification, and company enrichment for agents. | Pay per call, $5 minimum top-up |
 | [Mach GTM MCP](https://github.com/verma6uc/mach-gtm-mcp) | Open-source MCP server with 5 template-based helpers: build ICP, get a research checklist, score leads (0-100), draft cold email/LinkedIn from signals you provide, and build multi-touch sequences. Install: npx -y github:verma6uc/mach-gtm-mcp. | Free (open source) |
-| [RestoSignals](https://restosignals.com/restoapi) | Remote MCP server at api.restosignals.com/mcp: US restaurants and bars 1-6 months before they open, scored 0-100 from liquor, permit and business filings. OAuth or API key. | Free 100 credits (owner contacts on paid plans) |
+| [RestoSignals](https://restosignals.com/restoapi) | Remote MCP server for US restaurants and bars 1-6 months before opening, scored from liquor, permit and business filings. | Free 100 credits (owner contacts on paid plans) |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Open-source Agent Skills for presales: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. | Free (open source) |
 | [Salesforce Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/agentforce.html) | Expose Agentforce agents and prompt templates as MCP tools for external assistants. | Enterprise Edition+ |
 | [Signbee MCP](https://github.com/signbee/mcp) | Close deals autonomously by sending MSAs, NDAs, and contracts for two-party e-signing via [signb.ee](https://signb.ee) and [agent skill](https://github.com/signbee/skill). | Free tier (open source) |
