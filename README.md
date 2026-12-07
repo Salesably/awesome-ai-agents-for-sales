@@ -46,6 +46,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Hermes](https://www.buildwithhermes.com/) | White-label AI voice agent platform for agencies. Runs outbound and inbound calling campaigns with built-in CRM and per-client billing. | $149/mo+ |
 | [Jason AI (Reply.io)](https://reply.io/jason-ai/) | AI assistant for multi-channel outreach sequences. | Included with Reply.io |
 | [Mach GTM](https://machgtm.com) | AI outbound sales agent for B2B software teams (SaaS, IT services, AI services). Builds a Brain from your case studies, finds buying-signal leads, researches each prospect with source-verified facts, and drafts personalised email/LinkedIn/WhatsApp outreach. Every message requires human approval. Open-source MCP server available. | From $1k/seat |
+| [MimikFlow](https://mimikflow.com/) | AI SDR for LinkedIn: finds prospects from buying signals, sends invitations and follow-ups, replies and books meetings. | From €97/mo; 14-day free trial |
 | [Nooks](https://www.nooks.ai/) | AI dialer plus AI SDR agents for parallel dialing, prospect research, and call coaching. | Contact sales |
 | [Outlevo](https://outlevo.com/) | Paste your website: finds companies that fit, researches each, writes source-quoted emails, sends from warmed mailboxes, and books meetings. | Free plan; from $29/mo |
 | [Qualified (Piper)](https://www.qualified.com/) | Piper the AI SDR works inbound: engages website visitors, qualifies, and books meetings 24/7. | Contact sales |
