@@ -290,6 +290,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Signbee MCP](https://github.com/signbee/mcp) | Close deals autonomously by sending MSAs, NDAs, and contracts for two-party e-signing via [signb.ee](https://signb.ee) and [agent skill](https://github.com/signbee/skill). | Free tier (open source) |
 | [SimpleVerifier MCP](https://simpleverifier.com/docs/mcp) | Official remote server at simpleverifier.com/api/mcp. Lets agents verify emails with a live SMTP mailbox check and check phone numbers before a sequence sends, via OAuth or API key. | Pro plan ($39/mo) and up |
 | [Skael API MCP](https://api.skael.de/docs/mcp) | Official remote server for German B2B lead lists from the commercial register, Google Maps and job boards, with verified emails. | 30-day trial, then paid |
+| [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) | SovSales Radar — German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp). | Free public check without sign-in; free trial and paid plans |
 
 ## Agent Frameworks
 
