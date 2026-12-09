@@ -76,6 +76,7 @@ Tools for finding and qualifying potential buyers.
 | [Default](https://www.default.com/) | Inbound pipeline automation: enrich, route, qualify, and schedule leads instantly. | Contact sales |
 | [findmemail.io](https://findmemail.io/) | Plain-English ICP search with SMTP-verified founder/decision-maker emails. 32k+ companies indexed; built for indie founders. | Free - $200 lifetime |
 | [FullEnrich](https://fullenrich.com/) | Waterfall email and phone enrichment across 20+ data providers. | Credit-based |
+| [Graviola](https://graviola.dev/product) | Professional people search, projects, available work contact data, and authorized email workflows via MCP or REST API. | Free; Pro $40/workspace/month or $348/workspace/year; Enterprise custom |
 | [Kaspr](https://www.kaspr.io/) | LinkedIn Chrome extension for instant B2B contact data. | Free tier |
 | [Koala](https://getkoala.com/) | Website and product-usage intent signals with AI account prioritization. | Free tier |
 | [LeadSleuth](https://leads.zalize.com/) | Monitors Hacker News and Bluesky (Reddit coming soon) for buying-intent posts matching your ICP, then builds cited research dossiers with draft replies. Human-in-the-loop — never auto-sends. | Free (beta) |
