@@ -277,6 +277,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
 | [Fireflies MCP](https://docs.fireflies.ai/mcp) | Search meetings and pull transcripts and summaries into any agent. | Included with Fireflies |
+| [Hiring Signal Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/hiring-signal-research-mcp) | Open-source local MCP server for company hiring signals and public business changes, for sales and market-timing research. Powered by OpenAny, The B2A Gateway (https://openany.si). | Apache-2.0; data calls need an OpenAny API key |
 | [Honk](https://github.com/danii1/honk-crm) | Self-hosted CRM MCP server for leads, conversations, drafts, follow-ups, and pipeline records. | Free (self-hosted, AGPL-3.0) |
 | [HubSpot MCP Server](https://developers.hubspot.com/mcp) | Official remote server at mcp.hubspot.com. CRM objects, properties, and reports via OAuth. | Included with HubSpot |
 | [Kata Send](https://katasend.com) | Remote MCP server for cold email. Agents send to a lead list, follow up and answer replies. | 100 free emails; from $0.02/email |
