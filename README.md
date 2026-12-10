@@ -145,7 +145,7 @@ AI that analyzes sales calls and meetings.
 | [Balto](https://www.balto.ai/) | Real-time guidance for contact-center agents during live calls. | Contact sales |
 | [Chorus (ZoomInfo)](https://www.zoominfo.com/products/chorus) | Conversation intelligence integrated with ZoomInfo data. | Contact sales |
 | [Clari Copilot](https://www.clari.com/) | Revenue platform with conversation intelligence. Merged with Salesloft. | Contact sales |
-| [echo99](https://www.echo99.app/) | Transcribes sales calls on-device and lets reps replay a buyer’s words or mark a follow-up task. | Free |
+| [echo99](https://www.echo99.app/) | Free AI call recorder and note taker for Mac. Transcribes sales calls and summarizes next steps on-device. | Free |
 | [Fathom](https://fathom.video/) | Free AI notetaker with call summaries and CRM sync. | Free - $19/mo |
 | [Fireflies.ai](https://fireflies.ai/) | AI meeting assistant with transcription and action items. | Free - $19/mo |
 | [Gong](https://www.gong.io/) | Market leader. Analyzes calls, tracks deals, provides AI recommendations. 35% higher win rates reported. | ~$100/user/mo |
