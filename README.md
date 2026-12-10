@@ -100,6 +100,7 @@ Multi-channel sales engagement platforms.
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [DM Hero](https://dmhero.ai/) | Outbound Instagram DMs from your own account, with an AI Setter that qualifies replies and books the call. | $199/mo+ |
 | [Dripify](https://dripify.io/) | LinkedIn automation with smart sequences and AI-assisted messaging. | $39/mo+ |
 | [Expandi](https://expandi.io/) | Cloud-based LinkedIn and email automation with smart sequences. | $99/mo+ |
 | [HeyReach](https://www.heyreach.io/) | LinkedIn outreach at scale across unlimited senders with AI personalization. | $79/mo+ |
