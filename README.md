@@ -258,6 +258,7 @@ Open source AI sales agents and frameworks.
 |---------|-------------|-------|
 | [mach-gtm-mcp](https://github.com/verma6uc/mach-gtm-mcp) | Open-source MCP server connecting Claude, ChatGPT, and Cursor to five template-based outbound sales helpers: build ICP, score leads, draft outreach, get a research checklist, build sequences. Works only from what you give it. Install: npx -y github:verma6uc/mach-gtm-mcp. | New |
 | [Outlevo Community](https://github.com/Outlevo/outlevo-community) | Local AI SDR CLI (`npx outlevo start https://yourcompany.com`): website to ICP, matching companies, and sourced emails. Sends only what you approve. AGPLv3. | New |
+| [ramen-agents](https://github.com/reBuzz-llc/ramen-agents) | Local AI team that finds local-business leads, prices packages and drafts outreach emails you send. Apache-2.0. | New |
 | [SalesGPT](https://github.com/filip-michalsky/SalesGPT) | Context-aware AI sales agent using LangChain. | 2.8k+ |
 | [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Local sales agent that finds companies and decision makers, verifies emails, writes and sends cold email, and handles replies. Runs on your Claude or ChatGPT plan. | 6.8k+ |
 | [Warmbly](https://github.com/warmbly/warmbly) | AI-native cold email and warmup platform with agentic automations and deliverability controls. | 1k+ |
