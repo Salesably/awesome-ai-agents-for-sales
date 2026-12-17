@@ -224,6 +224,7 @@ AI for managing and delivering sales content.
 | [Consensus](https://goconsensus.com/) | Demo automation: AI-personalized interactive video demos with buyer analytics. | Contact sales |
 | [Dock](https://www.dock.us/) | Digital sales rooms with buyer engagement tracking. | Free - $49/mo |
 | [Docket](https://www.docketai.com/) | AI sales engineer that answers technical and RFP questions from your knowledge base. | Contact sales |
+| [DocuSign Envelope Overage vs PandaDoc CPQ Calculator](https://useaitools.me/tools/esignature-cpq-contract-cost-calculator/) | Client-side TCO calculator modeling DocuSign envelope overages ($4.50/extra) and Salesforce CPQ lock-in vs PandaDoc and modular proposal workflows. | Free |
 | [GTM Buddy](https://www.gtmbuddy.ai/) | Just-in-time enablement and digital sales rooms inside rep workflow. | Contact sales |
 | [Highspot](https://www.highspot.com/) | AI-powered content management with Nexus™ engine. New Agents for coaching (2025). | $50-100/user/mo |
 | [Letter AI](https://www.letter.ai/) | AI-native enablement: content, training, and roleplay in one platform. | Contact sales |
