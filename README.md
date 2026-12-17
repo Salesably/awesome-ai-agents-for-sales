@@ -230,6 +230,7 @@ AI for managing and delivering sales content.
 | [Mediafly](https://www.mediafly.com/) | Revenue enablement with interactive content. | Contact sales |
 | [Seismic](https://www.seismic.com/) | Enterprise enablement cloud with Aura Copilot and Role-Play Agent. ISO 42001 certified. | $60-120/user/mo |
 | [Showpad](https://www.showpad.com/) | Sales content and coaching platform. | Contact sales |
+| [SpokesX](https://www.spokesx.com/) | AI spokesperson and product video workspace with reusable virtual actors, isolated brand spaces, upfront credit quotes, and free pre-production calculators. | $35-$49/mo+ (free `/tools`) |
 | [Spekit](https://www.spekit.com/) | Just-in-time learning and enablement in workflow. | Contact sales |
 | [Trumpet](https://www.trumpet.app/) | Digital sales rooms with mutual action plans and buyer engagement signals. | Free tier |
 
