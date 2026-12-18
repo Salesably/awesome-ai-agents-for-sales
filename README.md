@@ -279,6 +279,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
 | [Email Validation LLC](https://email-validation.org/docs/mcp/) | Hosted MCP server that checks existing addresses before a CRM import or a send. Scoped API key or OAuth. | Prepaid credits, from $22 per 10,000 |
 | [Fireflies MCP](https://docs.fireflies.ai/mcp) | Search meetings and pull transcripts and summaries into any agent. | Included with Fireflies |
+| [FundedThisWeek MCP](https://github.com/DPWonder/fundedthisweek-open-data) | Daily U.S. SEC Form D startup funding MCP server and zero-auth JSON/CSV feed for sales agents. | Free (CC BY 4.0); alerts from $49/mo |
 | [Honk](https://github.com/danii1/honk-crm) | Self-hosted CRM MCP server for leads, conversations, drafts, follow-ups, and pipeline records. | Free (self-hosted, AGPL-3.0) |
 | [HubSpot MCP Server](https://developers.hubspot.com/mcp) | Official remote server at mcp.hubspot.com. CRM objects, properties, and reports via OAuth. | Included with HubSpot |
 | [Kata Send](https://katasend.com) | Remote MCP server for cold email. Agents send to a lead list, follow up and answer replies. | 100 free emails; from $0.02/email |
