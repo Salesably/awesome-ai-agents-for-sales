@@ -288,14 +288,16 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Linkedcamp MCP](https://docs.linkedcamp.com/mcp/overview) | Official remote server at mcp.linkedcamp.com. LinkedIn and email campaigns, unified inbox, leads and analytics in 133 tools. | Included with Linkedcamp, from $79/mo |
 | [looot MCP](https://looot.ai) | Remote MCP server at api.looot.ai/mcp: work email and phone lookup, email verification, and company enrichment for agents. | Pay per call, $5 minimum top-up |
 | [Mach GTM MCP](https://github.com/verma6uc/mach-gtm-mcp) | Open-source MCP server with 5 template-based helpers: build ICP, get a research checklist, score leads (0-100), draft cold email/LinkedIn from signals you provide, and build multi-touch sequences. Install: npx -y github:verma6uc/mach-gtm-mcp. | Free (open source) |
-| [PeopleSearch.im MCP](https://peoplesearch.im/mcp) | Remote server at peoplesearch.im/api/mcp (OAuth or API key). AI reads a plain-English ask into a B2B people search; returns LinkedIn profiles and live-verified work emails for one person or a whole list of companies or names. | 10 free credits; pay as you go from $5 |
+| [PeopleSearch.im MCP](https://peoplesearch.im/mcp) | Remote MCP server: turns a plain-English ask into a B2B people search and returns LinkedIn profiles and verified work emails. | 10 free credits; pay as you go from $5 |
 | [RestoSignals](https://restosignals.com/restoapi) | Remote MCP server for US restaurants and bars 1-6 months before opening, scored from liquor, permit and business filings. | Free 100 credits (owner contacts on paid plans) |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Open-source Agent Skills for presales: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. | Free (open source) |
 | [Salesforce Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/agentforce.html) | Expose Agentforce agents and prompt templates as MCP tools for external assistants. | Enterprise Edition+ |
 | [Signbee MCP](https://github.com/signbee/mcp) | Close deals autonomously by sending MSAs, NDAs, and contracts for two-party e-signing via [signb.ee](https://signb.ee) and [agent skill](https://github.com/signbee/skill). | Free tier (open source) |
 | [SimpleVerifier MCP](https://simpleverifier.com/docs/mcp) | Official remote server at simpleverifier.com/api/mcp. Lets agents verify emails with a live SMTP mailbox check and check phone numbers before a sequence sends, via OAuth or API key. | Pro plan ($39/mo) and up |
 | [Skael API MCP](https://api.skael.de/docs/mcp) | Official remote server for German B2B lead lists from the commercial register, Google Maps and job boards, with verified emails. | 30-day trial, then paid |
-| [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM agents read and write with two tools: one row per person, what was said, reminders. Never sends. | Free (hosted or self-hosted, AGPL-3.0) |
+| [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) | MCP server for German public procurement tenders: matches open tenders to your company profile and monitors new ones. | Free public check; 30-day trial, then €29.99/mo |
+| [StrataDB](https://stratadb.io/) | Remote MCP at mcp.stratadb.io for evidence-graded tech stack and subprocessor data, each claim with source and date. | Free plan (MCP included); paid plans |
+| [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM that agents read and write with two tools: one record per person, conversation history and reminders. Never sends. | Free (hosted or self-hosted, AGPL-3.0) |
 
 ## Agent Frameworks
 
