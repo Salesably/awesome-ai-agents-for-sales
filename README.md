@@ -128,10 +128,10 @@ AI tools for writing better sales emails.
 |------|-------------|---------|
 | [Autobound](https://www.autobound.ai/) | 700+ buying signals and 270M+ contacts feeding hyper-personalized email generation via API. | Free tier |
 | [Copy.ai](https://www.copy.ai/) | AI copywriting with 2,000+ integrations including Salesforce. | Free - $49/mo |
-| [Flowrite](https://www.flowrite.com/) | Turn bullet points into polished emails. | $5/mo+ |
 | [Humanlinker](https://www.humanlinker.com/) | Personality-based (DISC) AI personalization for email and LinkedIn. | Free tier |
 | [Jasper](https://www.jasper.ai/) | Enterprise AI content platform with brand voice training. | $39/mo+ |
 | [Lavender](https://www.lavender.ai/) | Real-time email coach. Scores emails, suggests fixes, provides recipient insights. | Free - $89/mo |
+| [MailMaestro (formerly Flowrite)](https://www.maestrolabs.com/) | Turn bullet points into polished emails. | Free plan; paid plans |
 | [Regie.ai](https://www.regie.ai/) | Generative AI for sales sequences with adaptive nurturing. | $35K+/year |
 | [Twain](https://www.twain.ai/) | AI communication assistant for sales outreach. | Free tier |
 
@@ -188,14 +188,13 @@ AI for understanding deal health and next best actions.
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [Backstory (formerly People.ai)](https://www.backstory.ai/) | AI captures all sales activity and maps it to deals. | Contact sales |
 | [Deal Clinic](https://www.salesably.ai/deal-clinic) | Diagnoses deals against your qualification framework. Surfaces gaps, generates action plans. | Contact sales |
 | [Dooly](https://www.dooly.ai/) | AI note-taking that updates CRM and tracks deal progress. | Free - $35/mo |
 | [Gong Forecast](https://www.gong.io/platform/revenue-forecasting-software/) | 300+ signals for deal prediction. 20% more accurate than CRM-only forecasts. | Contact sales |
 | [Microsoft 365 Copilot for Sales](https://www.microsoft.com/en-us/microsoft-365-copilot/copilot-for-sales) | Copilot in Outlook and Teams grounded in Dynamics 365 or Salesforce deal data. | $50/user/mo |
 | [Oliv](https://www.oliv.ai/) | Autonomous agents across the revenue lifecycle, built on call, email, and CRM context. | Contact sales |
-| [People.ai](https://www.people.ai/) | AI captures all sales activity and maps it to deals. | Contact sales |
 | [Scratchpad](https://www.scratchpad.com/) | Sales workspace with AI deal insights and pipeline management. | Free - $49/mo |
-| [Troops (Salesforce)](https://www.troops.ai/) | Deal alerts and pipeline hygiene via Slack. Acquired by Salesforce. | Salesforce |
 
 ## Revenue Intelligence & Forecasting
 
@@ -204,7 +203,6 @@ AI for pipeline visibility and revenue prediction.
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [Aviso](https://www.aviso.com/) | AI revenue intelligence with deal guidance and forecasting. | Contact sales |
-| [BoostUp](https://www.boostup.ai/) | Revenue operations platform with forecast accuracy. | Contact sales |
 | [Clari](https://www.clari.com/) | Revenue platform with AI forecasting. Merged with Salesloft (Dec 2025). | Contact sales |
 | [Ebsta](https://www.ebsta.com/) | Scores pipeline health and guides forecast calls with revenue intelligence. | Contact sales |
 | [Forecastio](https://forecastio.ai/) | AI sales forecasting for HubSpot. | Contact sales |
@@ -212,6 +210,7 @@ AI for pipeline visibility and revenue prediction.
 | [InsightSquared](https://www.insightsquared.com/) | Revenue intelligence and forecasting analytics. | Contact sales |
 | [Revenue.io](https://www.revenue.io/) | Sales engagement, conversation intelligence, and AI guidance with Salesforce context. | Contact sales |
 | [Salesforce Einstein](https://www.salesforce.com/einstein/) | Native AI for Salesforce with lead scoring and forecasting. | Salesforce add-on |
+| [Terret (formerly BoostUp)](https://www.terret.ai/) | Revenue platform with AI pipeline forecasting and conversation intelligence. | Contact sales |
 
 ## Sales Enablement & Content
 
@@ -326,7 +325,7 @@ Industry research on AI in sales.
 - [Gartner: AI in Sales](https://www.gartner.com/en/sales/topics/ai-in-sales) — 17% higher win rates with conversation intelligence
 - [HubSpot: Sales Trends Report](https://www.hubspot.com/sales-trends-report) — Annual survey of how reps use AI
 - [McKinsey: The Future of B2B Sales](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-b2b-sales-how-growth-champions-rewire-their-playbooks-with-ai) — How growth champions rewire playbooks with AI
-- [Outreach: Prospecting 2025](https://www.outreach.io/resources/research) — 54% of teams using AI for outbound emails
+- [Outreach: Prospecting 2025](https://www.outreach.ai/resources/blog/prospecting-2025) — 54% of teams using AI for outbound emails
 - [Salesforce: State of Sales](https://www.salesforce.com/resources/research-reports/state-of-sales/) — 5,500+ sales professionals on AI agents and revenue strategy
 - [Seismic: State of AI in Enablement](https://www.seismic.com/resources/) — 82% of AI adopters increasing investment
 
