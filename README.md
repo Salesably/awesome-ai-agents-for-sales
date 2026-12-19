@@ -297,6 +297,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) | MCP server for German public procurement tenders: matches open tenders to your company profile and monitors new ones. | Free public check; 30-day trial, then €29.99/mo |
 | [StrataDB](https://stratadb.io/) | Remote MCP at mcp.stratadb.io for evidence-graded tech stack and subprocessor data, each claim with source and date. | Free plan (MCP included); paid plans |
 | [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM that agents read and write with two tools: one record per person, conversation history and reminders. Never sends. | Free (hosted or self-hosted, AGPL-3.0) |
+| [traxy](https://traxy.ai) | traxy, the AI GTM engine for B2B teams: find ICP-matched leads and draft LinkedIn and email outbound via remote MCP. | traxy account required |
 
 ## Agent Frameworks
 
