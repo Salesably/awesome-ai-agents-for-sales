@@ -92,6 +92,7 @@ Tools for finding and qualifying potential buyers.
 | [Sell to State](https://selltostate.com/) | Government tenders and contract awards in 73 countries for AI agents (MCP, skills, API): open tenders, public buyers, competitor wins. | $49/mo |
 | [UserGems](https://www.usergems.com/) | Tracks job changes of past champions and surfaces warm paths with AI outreach. | Contact sales |
 | [Warmly](https://www.warmly.ai/) | Reveals warm website visitors and auto-engages them via AI chat, email, and LinkedIn. | Free tier |
+| [Wildcard](https://trywildcard.ai/) | Identifies humans and the buyers behind AI agents visiting your website; links AI agents to the person who sent them. | See website |
 | [ZoomInfo](https://www.zoominfo.com/) | Enterprise B2B intelligence platform with AI-powered intent data. | Contact sales |
 
 ## Outreach & Engagement
