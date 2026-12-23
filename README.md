@@ -55,6 +55,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Rox](https://www.rox.com/) | Agent swarms for AEs: generate pipeline, qualify, manage deals, expand accounts. Built for the Global 2000. | Contact sales |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | AI agents for prospecting, coaching, and CRM automation within Salesforce ecosystem. | Salesforce add-on |
 | [Salesforge (Agent Frank)](https://www.salesforge.ai/) | Autonomous AI SDR that writes, sends, and replies across unlimited mailboxes with built-in warmup. | $48/mo+ |
+| [ShipVoice Pro](https://shipvoice.dev/) | White-label AI voice agents for agencies: outbound call campaigns and inbound calls for each client. | $899 one-time |
 | [SoloRiff](https://soloriff.com/) | Finds buyers from your website, verifies emails, writes outreach, answers replies, runs live product demos and books meetings. | Pay as you go, from $0.16/lead |
 | [Unify](https://www.unifygtm.com/) | Warm outbound platform: intent signals, AI research agents, and sequencing in one system. | Contact sales |
 | [Vendo AI](https://vendo-ai.com/vendo-sdr/) | AI SDR that watches hiring, funding and leadership-change signals, finds the decision-maker and drafts the first email or LinkedIn message. | Free start; from $99/mo |
