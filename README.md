@@ -52,6 +52,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Qualified (Piper)](https://www.qualified.com/) | Piper the AI SDR works inbound: engages website visitors, qualifies, and books meetings 24/7. | Contact sales |
 | [Relevance AI](https://relevanceai.com/) | Build and deploy custom AI sales agents with no-code. | Free tier available |
 | [Revnu](https://revnu.com/) | AI growth hire. Finds buyers, writes email and LinkedIn outreach in your voice, handles replies, books meetings. | From $99/mo |
+| [Rookie](https://hirerookie.com/) | AI salesperson for LinkedIn: finds people with a reason to buy, writes, answers, closes. Always says it's an AI. | $149/mo for the first 10 customers, then $299/mo |
 | [Rox](https://www.rox.com/) | Agent swarms for AEs: generate pipeline, qualify, manage deals, expand accounts. Built for the Global 2000. | Contact sales |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | AI agents for prospecting, coaching, and CRM automation within Salesforce ecosystem. | Salesforce add-on |
 | [Salesforge (Agent Frank)](https://www.salesforge.ai/) | Autonomous AI SDR that writes, sends, and replies across unlimited mailboxes with built-in warmup. | $48/mo+ |
