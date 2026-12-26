@@ -102,6 +102,7 @@ Multi-channel sales engagement platforms.
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [Autotouch AI](https://www.autotouch.ai/) | AI-first sales engagement with Research Tables, 5-provider enrichment, 6-line parallel dialer, and Connected Apps MCP. | $299/mo+ |
 | [DM Hero](https://dmhero.ai/) | Outbound Instagram DMs from your own account, with an AI Setter that qualifies replies and books the call. | $199/mo+ |
 | [Dripify](https://dripify.io/) | LinkedIn automation with smart sequences and AI-assisted messaging. | $39/mo+ |
 | [Expandi](https://expandi.io/) | Cloud-based LinkedIn and email automation with smart sequences. | $99/mo+ |
