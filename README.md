@@ -53,7 +53,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Qualified (Piper)](https://www.qualified.com/) | Piper the AI SDR works inbound: engages website visitors, qualifies, and books meetings 24/7. | Contact sales |
 | [Relevance AI](https://relevanceai.com/) | Build and deploy custom AI sales agents with no-code. | Free tier available |
 | [Revnu](https://revnu.com/) | AI growth hire. Finds buyers, writes email and LinkedIn outreach in your voice, handles replies, books meetings. | From $99/mo |
-| [Rookie](https://hirerookie.com/) | AI salesperson for LinkedIn: finds people with a reason to buy, writes, answers, closes. Always says it's an AI. | $149/mo for the first 10 customers, then $299/mo |
+| [Rookie](https://hirerookie.com/) | AI salesperson for LinkedIn: finds people with a reason to buy, writes, answers and closes. Always says it's an AI. | $149/mo (first 10 customers), then $299/mo |
 | [Rox](https://www.rox.com/) | Agent swarms for AEs: generate pipeline, qualify, manage deals, expand accounts. Built for the Global 2000. | Contact sales |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | AI agents for prospecting, coaching, and CRM automation within Salesforce ecosystem. | Salesforce add-on |
 | [Salesforge (Agent Frank)](https://www.salesforge.ai/) | Autonomous AI SDR that writes, sends, and replies across unlimited mailboxes with built-in warmup. | $48/mo+ |
@@ -95,6 +95,7 @@ Tools for finding and qualifying potential buyers.
 | [UserGems](https://www.usergems.com/) | Tracks job changes of past champions and surfaces warm paths with AI outreach. | Contact sales |
 | [Warmly](https://www.warmly.ai/) | Reveals warm website visitors and auto-engages them via AI chat, email, and LinkedIn. | Free tier |
 | [Wildcard](https://trywildcard.ai/) | Identifies humans and the buyers behind AI agents visiting your website; links AI agents to the person who sent them. | See website |
+| [Winnowfield](https://www.winnowfield.ai/) | Sizes your market, scores B2B accounts, researches buyers with labeled sources, and drafts emails. Every send needs human approval. | $49/mo+ |
 | [ZoomInfo](https://www.zoominfo.com/) | Enterprise B2B intelligence platform with AI-powered intent data. | Contact sales |
 
 ## Outreach & Engagement
@@ -247,7 +248,7 @@ AI for keeping CRM data clean and actionable.
 | [Attio](https://attio.com/) | AI-native CRM with research agents, automations, and enrichment built in. | Free - $59/user/mo |
 | [Clearbit](https://clearbit.com/) | Real-time data enrichment and intent signals. Acquired by HubSpot. | Contact sales |
 | [Close](https://www.close.com/) | CRM with a built-in AI teammate that calls leads, qualifies, books meetings, and updates records. | $19/user/mo+ |
-| [CRMforAgents](https://crmforagents.ai/) | AI-native CRM built for AI agents. Each agent gets its own key and permissions, risky changes wait for approval, and every change is logged and can be undone. | Paid per agent |
+| [CRMforAgents](https://crmforagents.ai/) | CRM built for AI agents: per-agent keys and permissions, approvals for risky changes, and an undoable activity log. | Paid per agent |
 | [Day.ai](https://www.day.ai/) | AI-native CRM that builds and maintains itself from your calls and email. | Contact sales |
 | [Dropcontact](https://www.dropcontact.com/) | GDPR-compliant email enrichment. | €24/mo+ |
 | [FullContact](https://www.fullcontact.com/) | Identity resolution and data enrichment. | Contact sales |
@@ -303,7 +304,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) | MCP server for German public procurement tenders: matches open tenders to your company profile and monitors new ones. | Free public check; 30-day trial, then €29.99/mo |
 | [StrataDB](https://stratadb.io/) | Remote MCP at mcp.stratadb.io for evidence-graded tech stack and subprocessor data, each claim with source and date. | Free plan (MCP included); paid plans |
 | [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM that agents read and write with two tools: one record per person, conversation history and reminders. Never sends. | Free (hosted or self-hosted, AGPL-3.0) |
-| [traxy](https://traxy.ai) | traxy, the AI GTM engine for B2B teams: find ICP-matched leads and draft LinkedIn and email outbound via remote MCP. | traxy account required |
+| [traxy](https://traxy.ai) | Remote MCP server for an AI GTM platform: find ICP-matched leads, track buying signals, and draft LinkedIn and email outbound. | traxy account required |
 
 ## Agent Frameworks
 
