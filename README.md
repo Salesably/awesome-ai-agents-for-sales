@@ -123,6 +123,7 @@ Multi-channel sales engagement platforms.
 | [SalesLabel](https://sales-label.com) | White-label outbound sales infrastructure for B2B agencies. Done-for-you cold email deliverability, sender warm-up, mailbox rotation, and sequencing under your agency brand. | Contact sales |
 | [Salesloft](https://www.salesloft.com/) | Sales engagement with AI-powered cadences and analytics. Merged with Clari (2025). | Contact sales |
 | [Smartlead](https://www.smartlead.ai/) | Unlimited mailboxes with AI warmup and rotation. | $39/mo+ |
+| [Swift Outbox](https://swiftoutbox.com/) | AI reads each lead's website and writes one personal email per lead, sent from your own mailboxes. Free warm-up. | Free - $37/mo |
 | [Woodpecker](https://woodpecker.co/) | Cold email and LinkedIn outreach with deliverability tooling and AI copy. | $29/mo+ |
 
 ## Email Personalization & Copywriting
