@@ -129,16 +129,17 @@ Multi-channel sales engagement platforms.
 
 AI tools for writing better sales emails.
 
-| Tool | Description | Pricing |
-|------|-------------|---------|
-| [Autobound](https://www.autobound.ai/) | 700+ buying signals and 270M+ contacts feeding hyper-personalized email generation via API. | Free tier |
-| [Copy.ai](https://www.copy.ai/) | AI copywriting with 2,000+ integrations including Salesforce. | Free - $49/mo |
-| [Humanlinker](https://www.humanlinker.com/) | Personality-based (DISC) AI personalization for email and LinkedIn. | Free tier |
-| [Jasper](https://www.jasper.ai/) | Enterprise AI content platform with brand voice training. | $39/mo+ |
-| [Lavender](https://www.lavender.ai/) | Real-time email coach. Scores emails, suggests fixes, provides recipient insights. | Free - $89/mo |
-| [MailMaestro (formerly Flowrite)](https://www.maestrolabs.com/) | Turn bullet points into polished emails. | Free plan; paid plans |
-| [Regie.ai](https://www.regie.ai/) | Generative AI for sales sequences with adaptive nurturing. | $35K+/year |
-| [Twain](https://www.twain.ai/) | AI communication assistant for sales outreach. | Free tier |
+| Tool                                                            | Description                                                                                                        | Pricing               |
+|-----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-----------------------|
+| [Autobound](https://www.autobound.ai/)                          | 700+ buying signals and 270M+ contacts feeding hyper-personalized email generation via API.                        | Free tier             |
+| [Copy.ai](https://www.copy.ai/)                                 | AI copywriting with 2,000+ integrations including Salesforce.                                                      | Free - $49/mo         |
+| [Humanlinker](https://www.humanlinker.com/)                     | Personality-based (DISC) AI personalization for email and LinkedIn.                                                | Free tier             |
+| [Jasper](https://www.jasper.ai/)                                | Enterprise AI content platform with brand voice training.                                                          | $39/mo+               |
+| [Lavender](https://www.lavender.ai/)                            | Real-time email coach. Scores emails, suggests fixes, provides recipient insights.                                 | Free - $89/mo         |
+| [MailMaestro (formerly Flowrite)](https://www.maestrolabs.com/) | Turn bullet points into polished emails.                                                                           | Free plan; paid plans |
+| [Regie.ai](https://www.regie.ai/)                               | Generative AI for sales sequences with adaptive nurturing.                                                         | $35K+/year            |
+| [Twain](https://www.twain.ai/)                                  | AI communication assistant for sales outreach.                                                                     | Free tier             |
+| [MartLLM Ads Studio](https://martllm.com)                       | Finished product video ads and ad pictures from a brief, priced before each run, plus paused Meta campaign launch. | Prepaid               |
 
 ## Conversation Intelligence
 
