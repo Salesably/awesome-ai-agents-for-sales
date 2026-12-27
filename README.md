@@ -283,6 +283,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Attio MCP](https://docs.attio.com/mcp/overview) | Official remote server. Records, lists, and notes in natural language via OAuth. | Included with Attio |
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
+| [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) | Remote MCP server for store leads, B2B contact enrichment, and hiring-intent jobs from ATS career pages. | Pay per event; Apify account required |
 | [Email Validation LLC](https://email-validation.org/docs/mcp/) | Hosted MCP server that checks existing addresses before a CRM import or a send. Scoped API key or OAuth. | Prepaid credits, from $22 per 10,000 |
 | [Fireflies MCP](https://docs.fireflies.ai/mcp) | Search meetings and pull transcripts and summaries into any agent. | Included with Fireflies |
 | [FundedThisWeek MCP](https://github.com/DPWonder/fundedthisweek-open-data) | Daily U.S. SEC Form D startup funding MCP server. Free JSON and CSV previews; full CSV by email unlock. | Free (CC BY 4.0); alerts from $49/mo |
