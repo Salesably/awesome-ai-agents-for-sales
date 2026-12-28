@@ -59,7 +59,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [Salesforge (Agent Frank)](https://www.salesforge.ai/) | Autonomous AI SDR that writes, sends, and replies across unlimited mailboxes with built-in warmup. | $48/mo+ |
 | [SoloRiff](https://soloriff.com/) | Finds buyers from your website, verifies emails, writes outreach, answers replies, runs live product demos and books meetings. | Pay as you go, from $0.16/lead |
 | [Unify](https://www.unifygtm.com/) | Warm outbound platform: intent signals, AI research agents, and sequencing in one system. | Contact sales |
-| [Vendo AI](https://vendo-ai.com/vendo-sdr/) | AI SDR that watches hiring, funding and leadership-change signals, finds the decision-maker and drafts the first email or LinkedIn message. | Free start; from $99/mo |
+| [Vendo AI](https://vendo-ai.com/vendo-sdr/) | Digital employees for sales and service, plus Vendo SDR that watches hiring, funding and leadership-change signals, finds the person who decides and drafts the first email or LinkedIn message. | Free to start |
 | [VoiceOI](https://voiceoi.com/) | No-code outbound AI voice bots: qualify leads, live-transfer qualified callers to closers. VICIdial remote agents or any SIP carrier. | $30/bot/mo+ (prepaid) |
 | [Workforce Wave](https://www.workforcewave.com/) | AI voice agent for inbound calls. Answers 24/7, books appointments, and captures leads for small and mid-sized businesses. | Contact sales |
 
