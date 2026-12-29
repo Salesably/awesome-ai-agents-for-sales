@@ -194,6 +194,7 @@ AI for understanding deal health and next best actions.
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [Backstory (formerly People.ai)](https://www.backstory.ai/) | AI captures all sales activity and maps it to deals. | Contact sales |
+| [Cotton](https://www.heycotton.app/) | Reads your email, calendar and calls, maps each deal, and shows the next move. | 1,000 free credits once, no card; from $15/mo |
 | [Deal Clinic](https://www.salesably.ai/deal-clinic) | Diagnoses deals against your qualification framework. Surfaces gaps, generates action plans. | Contact sales |
 | [Dooly](https://www.dooly.ai/) | AI note-taking that updates CRM and tracks deal progress. | Free - $35/mo |
 | [Gong Forecast](https://www.gong.io/platform/revenue-forecasting-software/) | 300+ signals for deal prediction. 20% more accurate than CRM-only forecasts. | Contact sales |
