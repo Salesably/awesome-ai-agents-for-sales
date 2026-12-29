@@ -303,6 +303,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Skael API MCP](https://api.skael.de/docs/mcp) | Official remote server for German B2B lead lists from the commercial register, Google Maps and job boards, with verified emails. | 30-day trial, then paid |
 | [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) | MCP server for German public procurement tenders: matches open tenders to your company profile and monitors new ones. | Free public check; 30-day trial, then €29.99/mo |
 | [StrataDB](https://stratadb.io/) | Remote MCP at mcp.stratadb.io for evidence-graded tech stack and subprocessor data, each claim with source and date. | Free plan (MCP included); paid plans |
+| [Sumora Free API](https://github.com/Sumora/people-api) | Open-source remote MCP server: who runs a company, what it is, recent events and possible buyers, each with its source. | $1 credit, then $0.005 an answer; free to self-host (MIT) |
 | [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM that agents read and write with two tools: one record per person, conversation history and reminders. Never sends. | Free (hosted or self-hosted, AGPL-3.0) |
 | [traxy](https://traxy.ai) | Remote MCP server for an AI GTM platform: find ICP-matched leads, track buying signals, and draft LinkedIn and email outbound. | traxy account required |
 
