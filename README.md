@@ -237,6 +237,7 @@ AI for managing and delivering sales content.
 | [Showpad](https://www.showpad.com/) | Sales content and coaching platform. | Contact sales |
 | [Spekit](https://www.spekit.com/) | Just-in-time learning and enablement in workflow. | Contact sales |
 | [Trumpet](https://www.trumpet.app/) | Digital sales rooms with mutual action plans and buyer engagement signals. | Free tier |
+| [YapCam](https://yapcam.cc/teams) | Browser voice-following teleprompter and Send-a-Script filming links for sales reps, customer videos, and remote executive updates; zero install, 35 languages, MCP connector. | Free; Web Pro $19/yr; 5-seat Team $69/yr |
 
 ## CRM & Data Enrichment
 
