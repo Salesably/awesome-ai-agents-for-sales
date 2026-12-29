@@ -281,6 +281,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Apollo MCP](https://docs.apollo.io/docs/apollo-mcp) | Official server at mcp.apollo.io. Search, enrich, and sequence from the 265M+ contact database. | Included with Apollo |
 | [Argorant MCP](https://github.com/argorant/argorant-mcp) | Hosted remote server at mcp.argorant.com: search B2B contacts, find work emails, launch campaigns and sort replies. Asks before buying or sending. | Paid plans |
 | [Attio MCP](https://docs.attio.com/mcp/overview) | Official remote server. Records, lists, and notes in natural language via OAuth. | Included with Attio |
+| [clinko.ai MCP](https://clinko.ai/en/) | Find potential buyers by role and company, then ask for an introduction through your AI assistant. | Account required |
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
 | [Email Validation LLC](https://email-validation.org/docs/mcp/) | Hosted MCP server that checks existing addresses before a CRM import or a send. Scoped API key or OAuth. | Prepaid credits, from $22 per 10,000 |
