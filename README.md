@@ -50,6 +50,7 @@ Fully autonomous agents that handle end-to-end outbound prospecting.
 | [MimikFlow](https://mimikflow.com/) | AI SDR for LinkedIn: finds prospects from buying signals, sends invitations and follow-ups, replies and books meetings. | From €97/mo; 14-day free trial |
 | [Nooks](https://www.nooks.ai/) | AI dialer plus AI SDR agents for parallel dialing, prospect research, and call coaching. | Contact sales |
 | [Outlevo](https://outlevo.com/) | Paste your website: finds companies that fit, researches each, writes source-quoted emails, sends from warmed mailboxes, and books meetings. | Free plan; from $29/mo |
+| [PulseAgent](https://pulseagent.io/) | Autonomous 24/7 B2B revenue agents across Web Chat, WhatsApp, Telegram, and email with a built-in AI Search Visibility (GEO) audit and human-in-the-loop approval guardrails. | Free tier; from $49/mo |
 | [Qualified (Piper)](https://www.qualified.com/) | Piper the AI SDR works inbound: engages website visitors, qualifies, and books meetings 24/7. | Contact sales |
 | [Relevance AI](https://relevanceai.com/) | Build and deploy custom AI sales agents with no-code. | Free tier available |
 | [Revnu](https://revnu.com/) | AI growth hire. Finds buyers, writes email and LinkedIn outreach in your voice, handles replies, books meetings. | From $99/mo |
