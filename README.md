@@ -267,6 +267,7 @@ Open source AI sales agents and frameworks.
 | [ramen-agents](https://github.com/reBuzz-llc/ramen-agents) | Local AI team that finds local-business leads, prices packages and drafts outreach emails you send. Apache-2.0. | New |
 | [SalesGPT](https://github.com/filip-michalsky/SalesGPT) | Context-aware AI sales agent using LangChain. | 2.8k+ |
 | [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Local sales agent that finds companies and decision makers, verifies emails, writes and sends cold email, and handles replies. Runs on your Claude or ChatGPT plan. | 6.8k+ |
+| [Splee](https://github.com/Iweisc/splee) | Self-hosted AI SDR: finds your buyers, writes and sends cold email from your own mailboxes, drafts replies. AGPL-3.0. | New |
 | [Warmbly](https://github.com/warmbly/warmbly) | AI-native cold email and warmup platform with agentic automations and deliverability controls. | 1k+ |
 | [WarmySender](https://github.com/warmysender-oss/warmysender) | Self-hostable cold email engine (AGPL-3.0) with sequences and an MCP server; agents can't send directly or raise limits. | New |
 
