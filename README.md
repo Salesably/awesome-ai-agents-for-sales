@@ -163,6 +163,7 @@ AI that analyzes sales calls and meetings.
 | [Read AI](https://www.read.ai/) | Meeting summaries plus email and messaging insights across Zoom, Meet, and Teams. | Free - $20/mo |
 | [Speak AI](https://speakai.co) | Conversation intelligence + voice-driven sales automation. Scores calls against your own methodology, human-reviewed. | Contact sales |
 | [Sybill](https://www.sybill.ai/) | Emotion-based insights from sales calls. | Contact sales |
+| [TingTing Notes](https://www.tingtingnotes.com/) | Summarizes customer meetings in Chinese and extracts follow-up tasks using sales visit templates. | CNY 29/mo or 99/yr |
 | [tl;dv](https://tldv.io/) | Record, transcribe, and summarize meetings with multi-meeting AI reports. | Free - $18/mo |
 | [Zime](https://zime.ai/) | Real-time in-call nudges plus automatic CRM updates. Covers Zoom, Meet, Teams, and in-person meetings. | Contact sales |
 
