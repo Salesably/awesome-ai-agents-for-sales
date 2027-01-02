@@ -280,6 +280,7 @@ Plug AI agents straight into your sales stack. Official [Model Context Protocol]
 | [Anthropic Sales Plugin](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | Open-source Claude plugin: account research, call prep, pipeline review, forecast, and CRM hygiene skills. | Free (open source) |
 | [Apollo MCP](https://docs.apollo.io/docs/apollo-mcp) | Official server at mcp.apollo.io. Search, enrich, and sequence from the 265M+ contact database. | Included with Apollo |
 | [Argorant MCP](https://github.com/argorant/argorant-mcp) | Hosted remote server at mcp.argorant.com: search B2B contacts, find work emails, launch campaigns and sort replies. Asks before buying or sending. | Paid plans |
+| [Biomee B2B Data MCP](https://github.com/biome-venture/apify-b2b-workflows) | Pure-HTTP B2B domain email finder, live DNS MX/SPF/DMARC verification, 40+ tech stack signals, and ATS job search (biomee/b2b-domain-lead-enricher). Install: npx -y github:biome-venture/apify-b2b-workflows. | Free /mo Apify credit; .003/domain |
 | [Attio MCP](https://docs.attio.com/mcp/overview) | Official remote server. Records, lists, and notes in natural language via OAuth. | Included with Attio |
 | [Close MCP](https://developer.close.com/mcp/) | Official server with read, safe-write, and destructive scopes. | Included with Close |
 | [Customermates MCP](https://github.com/customermates/customermates) | CRM with a native MCP endpoint. Agents read and write records and draft replies that you review. | Free plan; from €12/user/mo |
