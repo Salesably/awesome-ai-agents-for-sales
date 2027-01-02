@@ -262,6 +262,7 @@ Open source AI sales agents and frameworks.
 
 | Project | Description | Stars |
 |---------|-------------|-------|
+| [ATS Hiring Signals Cookbook & MCP](https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals) | MIT Python SDK, CLI, and MCP server feeding AI sales agents live hiring signals from 6 ATS platforms. | New |
 | [mach-gtm-mcp](https://github.com/verma6uc/mach-gtm-mcp) | Open-source MCP server connecting Claude, ChatGPT, and Cursor to five template-based outbound sales helpers: build ICP, score leads, draft outreach, get a research checklist, build sequences. Works only from what you give it. Install: npx -y github:verma6uc/mach-gtm-mcp. | New |
 | [Outlevo Community](https://github.com/Outlevo/outlevo-community) | Local AI SDR CLI (`npx outlevo start https://yourcompany.com`): website to ICP, matching companies, and sourced emails. Sends only what you approve. AGPLv3. | New |
 | [ramen-agents](https://github.com/reBuzz-llc/ramen-agents) | Local AI team that finds local-business leads, prices packages and drafts outreach emails you send. Apache-2.0. | New |
